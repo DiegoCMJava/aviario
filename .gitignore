@@ -1,0 +1,23 @@
+# Archivos de configuración de VSCode
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store        # macOS
+Thumbs.db        # Windows
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Node.js (solo si llegas a usar npm en el futuro)
+node_modules/
+
+# Builds o distribuciones (si llegas a generar versiones compiladas)
+dist/
+build/
+
+# Archivos de entorno (si usas variables locales)
+.env
